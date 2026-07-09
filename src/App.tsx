@@ -398,6 +398,7 @@ export default function App() {
             {/* Report Dashboard Main */}
             <ReportDashboard
               report={report}
+              manuscriptText={manuscriptText}
               onAcceptSuggestion={handleAcceptSuggestion}
               onRejectSuggestion={handleRejectSuggestion}
               onAcceptAllSuggestions={handleAcceptAllSuggestions}
