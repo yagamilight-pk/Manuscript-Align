@@ -1,0 +1,6 @@
+{
+  "name": "ManuscriptAlign",
+  "description": "AI-powered manuscript compliance assistant that checks articles against journal guidelines, auto-fixes formatting, and highlights structure and style gaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
